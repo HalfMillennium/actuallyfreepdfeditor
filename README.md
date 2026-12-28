@@ -3,6 +3,10 @@
 A PDF editor that is actually free. No account, no upload, no watermark, and no
 "free trial" that asks for a card at the download step.
 
+**[Try it at actuallyfreepdfeditor.com](https://actuallyfreepdfeditor.com)**
+
+![The editor with a sample agreement open: one line of text being edited, a highlighted sentence and a typed signature](docs/images/screenshot.png)
+
 Your file is opened with [pdf.js](https://mozilla.github.io/pdf.js/), edited in
 memory, and written back out with [pdf-lib](https://pdf-lib.js.org) — all inside
 your own browser tab. Nothing is sent to a server, because there is no server.
